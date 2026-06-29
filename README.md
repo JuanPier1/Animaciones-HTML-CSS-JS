@@ -1,7 +1,7 @@
 # Práctica de animaciones con CSS y JS
 
 ### Para visualizar la página entre al siguiente link:
-    https://juanpier1.github.io/Animaciones%20HTML/CSS/JS
+    https://juanpier1.github.io/Animaciones-HTML-CSS-JS/animacionesCSS.html
 
 ## Screenshots
 ![preview](Assets/vistaweb.jpg)
